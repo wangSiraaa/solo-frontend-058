@@ -1,0 +1,462 @@
+{
+  "generatedAt": "2026-12-10T18:38:24.203Z",
+  "turns": 12,
+  "results": {
+    "worker": {
+      "mode": "worker",
+      "readerKind": "canvas-worker",
+      "scorePackage": "../../packages/bench/mega-violin.js",
+      "turns": [
+        {
+          "turn": 1,
+          "index": 1,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0,
+          "paintMs": 16.1,
+          "renderMs": null
+        },
+        {
+          "turn": 2,
+          "index": 2,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0.1,
+          "paintMs": 6.8,
+          "renderMs": null
+        },
+        {
+          "turn": 3,
+          "index": 3,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0.1,
+          "paintMs": 11.6,
+          "renderMs": null
+        },
+        {
+          "turn": 4,
+          "index": 4,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0,
+          "paintMs": 6.8,
+          "renderMs": null
+        },
+        {
+          "turn": 5,
+          "index": 5,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0,
+          "paintMs": 8.7,
+          "renderMs": null
+        },
+        {
+          "turn": 6,
+          "index": 6,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0,
+          "paintMs": 15.8,
+          "renderMs": null
+        },
+        {
+          "turn": 7,
+          "index": 7,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0,
+          "paintMs": 6.5,
+          "renderMs": null
+        },
+        {
+          "turn": 8,
+          "index": 8,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0,
+          "paintMs": 13.6,
+          "renderMs": null
+        },
+        {
+          "turn": 9,
+          "index": 9,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0.1,
+          "paintMs": 6.2,
+          "renderMs": null
+        },
+        {
+          "turn": 10,
+          "index": 10,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0,
+          "paintMs": 10.9,
+          "renderMs": null
+        },
+        {
+          "turn": 11,
+          "index": 11,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0,
+          "paintMs": 7.4,
+          "renderMs": null
+        },
+        {
+          "turn": 12,
+          "index": 12,
+          "cacheHit": true,
+          "skipped": false,
+          "swapMs": 0,
+          "paintMs": 11.3,
+          "renderMs": null
+        }
+      ],
+      "scale": 1.5,
+      "measuredWindowMs": 598.9,
+      "frame": {
+        "n": 43,
+        "avg": 16.66,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8,
+        "over24ms": 0,
+        "over50ms": 0
+      },
+      "longTaskCount": 0,
+      "longtasks": [],
+      "maxLongTaskMs": 0,
+      "turnSwapP95Ms": 0.1,
+      "turnPaintP95Ms": 16.1,
+      "allCacheHits": true,
+      "cache": {
+        "keys": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "size": 4,
+        "capacity": 4,
+        "retainedBytes": 0,
+        "cacheStats": {
+          "puts": 14,
+          "hits": 12,
+          "misses": 0,
+          "evictions": 10,
+          "closedBytes": 0
+        },
+        "inflight": []
+      },
+      "heap": {
+        "usedBefore": 8197463,
+        "usedAfter": 8233211,
+        "deltaBytes": 35748,
+        "deltaMiB": 0.034,
+        "totalBefore": 11569435,
+        "totalAfter": 11569435
+      },
+      "syncRenderMs": [],
+      "workerRenderMsTotal": 109,
+      "fallbackToSlice": 0,
+      "pageCount": 14,
+      "notesPerPageApprox": 2316,
+      "beatFrames": 65,
+      "perfDebug": {
+        "rawLongtaskCount": 0,
+        "ltStartCount": 0,
+        "measureStart": 537.2,
+        "measureEnd": 1136.1,
+        "rawStarts": [],
+        "rawDurations": [],
+        "observerError": null
+      },
+      "pageErrors": [],
+      "cpuThrottleRate": 1
+    },
+    "sync": {
+      "mode": "sync",
+      "readerKind": "legacy-svg-sync",
+      "scorePackage": "../../packages/bench/mega-violin.js",
+      "turns": [
+        {
+          "turn": 1,
+          "index": 1,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 161.7,
+          "paintMs": 167.2,
+          "renderMs": 161.6
+        },
+        {
+          "turn": 2,
+          "index": 2,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 153.3,
+          "paintMs": 335.7,
+          "renderMs": 153.3
+        },
+        {
+          "turn": 3,
+          "index": 3,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 166.3,
+          "paintMs": 339.6,
+          "renderMs": 166.3
+        },
+        {
+          "turn": 4,
+          "index": 4,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 159.5,
+          "paintMs": 420.8,
+          "renderMs": 159.5
+        },
+        {
+          "turn": 5,
+          "index": 5,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 149.6,
+          "paintMs": 349.8,
+          "renderMs": 149.6
+        },
+        {
+          "turn": 6,
+          "index": 6,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 161.6,
+          "paintMs": 353.9,
+          "renderMs": 161.6
+        },
+        {
+          "turn": 7,
+          "index": 7,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 161.4,
+          "paintMs": 337.9,
+          "renderMs": 161.3
+        },
+        {
+          "turn": 8,
+          "index": 8,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 147.1,
+          "paintMs": 324.9,
+          "renderMs": 147.1
+        },
+        {
+          "turn": 9,
+          "index": 9,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 151.9,
+          "paintMs": 322.9,
+          "renderMs": 151.9
+        },
+        {
+          "turn": 10,
+          "index": 10,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 150.9,
+          "paintMs": 333.6,
+          "renderMs": 150.9
+        },
+        {
+          "turn": 11,
+          "index": 11,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 147.6,
+          "paintMs": 319.7,
+          "renderMs": 147.5
+        },
+        {
+          "turn": 12,
+          "index": 12,
+          "cacheHit": false,
+          "skipped": false,
+          "swapMs": 157.8,
+          "paintMs": 380,
+          "renderMs": 157.8
+        }
+      ],
+      "scale": null,
+      "measuredWindowMs": 4301.6,
+      "frame": {
+        "n": 29,
+        "avg": 131.6,
+        "p50": 16.7,
+        "p95": 366.6,
+        "p99": 400,
+        "max": 400,
+        "over24ms": 11,
+        "over50ms": 10
+      },
+      "longTaskCount": 14,
+      "longtasks": [
+        {
+          "start": 842.3,
+          "duration": 366
+        },
+        {
+          "start": 3604.6,
+          "duration": 366
+        },
+        {
+          "start": 1612.1,
+          "duration": 351
+        },
+        {
+          "start": 1260.5,
+          "duration": 349
+        },
+        {
+          "start": 4301.6,
+          "duration": 349
+        },
+        {
+          "start": 502.8,
+          "duration": 339
+        },
+        {
+          "start": 1963.7,
+          "duration": 339
+        },
+        {
+          "start": 165.8,
+          "duration": 335
+        },
+        {
+          "start": 2951.8,
+          "duration": 329
+        },
+        {
+          "start": 2304.9,
+          "duration": 320
+        },
+        {
+          "start": 2629.8,
+          "duration": 320
+        },
+        {
+          "start": 3284.4,
+          "duration": 320
+        },
+        {
+          "start": -0.1,
+          "duration": 165
+        },
+        {
+          "start": 1208.3,
+          "duration": 52
+        }
+      ],
+      "maxLongTaskMs": 366,
+      "turnSwapP95Ms": 166.3,
+      "turnPaintP95Ms": 420.8,
+      "allCacheHits": false,
+      "cache": {
+        "keys": [],
+        "size": 0,
+        "capacity": 0,
+        "retainedBytes": 0,
+        "cacheStats": {
+          "puts": 0,
+          "hits": 0,
+          "misses": 0,
+          "evictions": 0,
+          "closedBytes": 0
+        },
+        "inflight": []
+      },
+      "heap": {
+        "usedBefore": 8412335,
+        "usedAfter": 8431411,
+        "deltaBytes": 19076,
+        "deltaMiB": 0.018,
+        "totalBefore": 18184479,
+        "totalAfter": 26552607
+      },
+      "syncRenderMs": [
+        179,
+        161.6,
+        153.3,
+        166.3,
+        159.5,
+        149.6,
+        161.6,
+        161.3,
+        147.1,
+        151.9,
+        150.9,
+        147.5,
+        157.8
+      ],
+      "workerRenderMsTotal": null,
+      "fallbackToSlice": 0,
+      "pageCount": 14,
+      "notesPerPageApprox": 2316,
+      "beatFrames": 41,
+      "perfDebug": {
+        "rawLongtaskCount": 17,
+        "ltStartCount": 3,
+        "measureStart": 867,
+        "measureEnd": 5168.6,
+        "rawStarts": [
+          143,
+          377.2,
+          648,
+          866.9,
+          1032.8,
+          1369.8,
+          1709.3,
+          2075.3,
+          2127.5,
+          2479.1,
+          2830.7,
+          3171.9,
+          3496.8,
+          3818.8,
+          4151.4,
+          4471.6,
+          5168.6
+        ],
+        "rawDurations": [
+          234,
+          220,
+          74,
+          165,
+          335,
+          339,
+          366,
+          52,
+          349,
+          351,
+          339,
+          320,
+          320,
+          329,
+          320,
+          366,
+          349
+        ],
+        "observerError": null
+      },
+      "pageErrors": [],
+      "cpuThrottleRate": 8
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-10T18:32:01.089Z",
+  "steps": [
+    {
+      "name": "首页展示 3 张曲目卡",
+      "ok": true,
+      "detail": "cards=3, 首张=晨曦交响组曲"
+    },
+    {
+      "name": "晨曦组曲列出 10 个声部",
+      "ok": true,
+      "detail": "parts=10"
+    },
+    {
+      "name": "选定声部后按需载入 violin1 包并开谱（18 页）",
+      "ok": true,
+      "detail": "beatLamps=4"
+    },
+    {
+      "name": "真实按钮×3 + 键盘×1 翻到第 5 页",
+      "ok": true,
+      "detail": "indicator=第 5 / 18 页 缓存=[3 · 4 · 5 · 6]"
+    },
+    {
+      "name": "顶部节拍灯随帧跳动",
+      "ok": true,
+      "detail": "{\"a\":\"scale(1.102)\",\"b\":\"scale(1.011)\",\"changed\":true}"
+    },
+    {
+      "name": "谱务台渲染 4 条许可/副本状态",
+      "ok": true,
+      "detail": "rows=4"
+    },
+    {
+      "name": "第一小提琴版权失效 → 签领被拒 LICENSE_EXPIRED",
+      "ok": true,
+      "detail": "⛔ 签领被拒 LICENSE_EXPIRED 许可 LIC-DAWN-VLN1 已于 2026-09-01T00:00:00+08:00 失效"
+    },
+    {
+      "name": "长笛许可有效且副本够用 → 出单 ORD-0001",
+      "ok": true,
+      "detail": "✅ 签领成功 ORD-0001 · 长笛 · 修订 v1 · 副本 #1 · 指纹 6f312f4a"
+    },
+    {
+      "name": "点击历史单可查看定格快照",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "谱务台四项验收情景 17 项检查全过",
+      "ok": true,
+      "detail": "pass=17 fail=0"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

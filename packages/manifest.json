@@ -1,0 +1,250 @@
+{
+  "format": "orch-epart-packages-manifest/v1",
+  "generatedBy": "scripts/build-packages.mjs",
+  "note": "确定性矢量乐谱模型包；无静态图像。选中声部时按需动态加载。",
+  "packages": [
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "violin1",
+      "partName": "第一小提琴",
+      "file": "packages/dawn/violin1.js",
+      "bytes": 309359,
+      "pages": 18,
+      "measures": 576,
+      "notes": 7237
+    },
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "violin2",
+      "partName": "第二小提琴",
+      "file": "packages/dawn/violin2.js",
+      "bytes": 196963,
+      "pages": 16,
+      "measures": 448,
+      "notes": 4588
+    },
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "viola",
+      "partName": "中提琴",
+      "file": "packages/dawn/viola.js",
+      "bytes": 173296,
+      "pages": 14,
+      "measures": 392,
+      "notes": 4047
+    },
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "cello",
+      "partName": "大提琴",
+      "file": "packages/dawn/cello.js",
+      "bytes": 176098,
+      "pages": 14,
+      "measures": 392,
+      "notes": 4065
+    },
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "flute",
+      "partName": "长笛",
+      "file": "packages/dawn/flute.js",
+      "bytes": 141393,
+      "pages": 12,
+      "measures": 336,
+      "notes": 3465
+    },
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "oboe",
+      "partName": "双簧管",
+      "file": "packages/dawn/oboe.js",
+      "bytes": 85685,
+      "pages": 12,
+      "measures": 288,
+      "notes": 2228
+    },
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "clarinet",
+      "partName": "单簧管",
+      "file": "packages/dawn/clarinet.js",
+      "bytes": 138521,
+      "pages": 12,
+      "measures": 336,
+      "notes": 3415
+    },
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "horn",
+      "partName": "圆号",
+      "file": "packages/dawn/horn.js",
+      "bytes": 70339,
+      "pages": 10,
+      "measures": 240,
+      "notes": 1802
+    },
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "trumpet",
+      "partName": "小号",
+      "file": "packages/dawn/trumpet.js",
+      "bytes": 72426,
+      "pages": 10,
+      "measures": 240,
+      "notes": 1876
+    },
+    {
+      "pieceId": "dawn",
+      "pieceTitle": "晨曦交响组曲",
+      "partId": "timpani",
+      "partName": "定音鼓",
+      "file": "packages/dawn/timpani.js",
+      "bytes": 24698,
+      "pages": 8,
+      "measures": 120,
+      "notes": 793
+    },
+    {
+      "pieceId": "valley",
+      "pieceTitle": "峡谷回响",
+      "partId": "violin1",
+      "partName": "第一小提琴",
+      "file": "packages/valley/violin1.js",
+      "bytes": 240453,
+      "pages": 14,
+      "measures": 448,
+      "notes": 5593
+    },
+    {
+      "pieceId": "valley",
+      "pieceTitle": "峡谷回响",
+      "partId": "violin2",
+      "partName": "第二小提琴",
+      "file": "packages/valley/violin2.js",
+      "bytes": 146754,
+      "pages": 12,
+      "measures": 336,
+      "notes": 3429
+    },
+    {
+      "pieceId": "valley",
+      "pieceTitle": "峡谷回响",
+      "partId": "cello",
+      "partName": "大提琴",
+      "file": "packages/valley/cello.js",
+      "bytes": 153959,
+      "pages": 12,
+      "measures": 336,
+      "notes": 3532
+    },
+    {
+      "pieceId": "valley",
+      "pieceTitle": "峡谷回响",
+      "partId": "flute",
+      "partName": "长笛",
+      "file": "packages/valley/flute.js",
+      "bytes": 116100,
+      "pages": 10,
+      "measures": 280,
+      "notes": 2832
+    },
+    {
+      "pieceId": "valley",
+      "pieceTitle": "峡谷回响",
+      "partId": "horn",
+      "partName": "圆号",
+      "file": "packages/valley/horn.js",
+      "bytes": 70492,
+      "pages": 10,
+      "measures": 240,
+      "notes": 1801
+    },
+    {
+      "pieceId": "valley",
+      "pieceTitle": "峡谷回响",
+      "partId": "perc",
+      "partName": "打击乐",
+      "file": "packages/valley/perc.js",
+      "bytes": 26644,
+      "pages": 8,
+      "measures": 120,
+      "notes": 833
+    },
+    {
+      "pieceId": "night",
+      "pieceTitle": "夜航小交响曲",
+      "partId": "violin1",
+      "partName": "第一小提琴",
+      "file": "packages/night/violin1.js",
+      "bytes": 159330,
+      "pages": 12,
+      "measures": 384,
+      "notes": 3595
+    },
+    {
+      "pieceId": "night",
+      "pieceTitle": "夜航小交响曲",
+      "partId": "violin2",
+      "partName": "第二小提琴",
+      "file": "packages/night/violin2.js",
+      "bytes": 115360,
+      "pages": 12,
+      "measures": 336,
+      "notes": 2616
+    },
+    {
+      "pieceId": "night",
+      "pieceTitle": "夜航小交响曲",
+      "partId": "viola",
+      "partName": "中提琴",
+      "file": "packages/night/viola.js",
+      "bytes": 96465,
+      "pages": 10,
+      "measures": 280,
+      "notes": 2169
+    },
+    {
+      "pieceId": "night",
+      "pieceTitle": "夜航小交响曲",
+      "partId": "cello",
+      "partName": "大提琴",
+      "file": "packages/night/cello.js",
+      "bytes": 96359,
+      "pages": 10,
+      "measures": 280,
+      "notes": 2147
+    },
+    {
+      "pieceId": "night",
+      "pieceTitle": "夜航小交响曲",
+      "partId": "clarinet",
+      "partName": "单簧管",
+      "file": "packages/night/clarinet.js",
+      "bytes": 44139,
+      "pages": 8,
+      "measures": 192,
+      "notes": 1101
+    },
+    {
+      "pieceId": "bench",
+      "pieceTitle": "高密压力谱",
+      "partId": "mega-violin",
+      "partName": "超高密第一小提琴（压测）",
+      "file": "packages/bench/mega-violin.js",
+      "bytes": 1347380,
+      "pages": 14,
+      "measures": 1344,
+      "notes": 31804,
+      "benchmarkOnly": true
+    }
+  ]
+}

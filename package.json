@@ -1,0 +1,24 @@
+{
+  "name": "orch-epart-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "交响乐团电子分谱翻页器 + 排练谱务签领台（本机矢量现绘、离屏预绘、有界缓存、许可与副本额签领）",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build:packages": "node scripts/build-packages.mjs",
+    "check:budget": "node scripts/check-budget.mjs",
+    "test": "node --test test/",
+    "desk:scenario": "node scripts/desk-scenario.mjs",
+    "bench": "node scripts/bench-browser.mjs",
+    "bench:all": "node scripts/bench-browser.mjs --all",
+    "smoke": "node scripts/smoke-ui.mjs",
+    "verify": "node scripts/build-packages.mjs && node scripts/check-budget.mjs && node --test test/ && node scripts/desk-scenario.mjs && node scripts/bench-browser.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}

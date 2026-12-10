@@ -1,0 +1,197 @@
+
+> orch-epart-desk@1.0.0 verify
+> node scripts/build-packages.mjs && node scripts/check-budget.mjs && node --test test/ && node scripts/desk-scenario.mjs && node scripts/bench-browser.mjs
+
+  ✓ dawn/violin1    18页 576小节  7237音符 302.1 KiB
+  ✓ dawn/violin2    16页 448小节  4588音符 192.3 KiB
+  ✓ dawn/viola      14页 392小节  4047音符 169.2 KiB
+  ✓ dawn/cello      14页 392小节  4065音符 172.0 KiB
+  ✓ dawn/flute      12页 336小节  3465音符 138.1 KiB
+  ✓ dawn/oboe       12页 288小节  2228音符 83.7 KiB
+  ✓ dawn/clarinet   12页 336小节  3415音符 135.3 KiB
+  ✓ dawn/horn       10页 240小节  1802音符 68.7 KiB
+  ✓ dawn/trumpet    10页 240小节  1876音符 70.7 KiB
+  ✓ dawn/timpani     8页 120小节   793音符 24.1 KiB
+  ✓ valley/violin1    14页 448小节  5593音符 234.8 KiB
+  ✓ valley/violin2    12页 336小节  3429音符 143.3 KiB
+  ✓ valley/cello      12页 336小节  3532音符 150.4 KiB
+  ✓ valley/flute      10页 280小节  2832音符 113.4 KiB
+  ✓ valley/horn       10页 240小节  1801音符 68.8 KiB
+  ✓ valley/perc        8页 120小节   833音符 26.0 KiB
+  ✓ night/violin1    12页 384小节  3595音符 155.6 KiB
+  ✓ night/violin2    12页 336小节  2616音符 112.7 KiB
+  ✓ night/viola      10页 280小节  2169音符 94.2 KiB
+  ✓ night/cello      10页 280小节  2147音符 94.1 KiB
+  ✓ night/clarinet    8页 192小节  1101音符 43.1 KiB
+  ✓ bench/mega-violin   14页 1344小节 1315.8 KiB（实测压力包）
+
+共生成 22 个声部包，合计 3.82 MiB（按需加载，不计入最初程序 131072 字节预算）
+最初程序静态加载图（index.html + 直接 CSS + 静态 import 闭包）：
+    15206 B     14.85 KiB  styles.css
+     5007 B      4.89 KiB  src/music/catalog.js
+     3300 B      3.22 KiB  src/ui/home.js
+     1686 B      1.65 KiB  src/main.js
+     1602 B      1.56 KiB  index.html
+
+合计 26801 字节 = 26.17 KiB / 预算 131072 字节 (128 KiB)
+预算余量 104271 字节（101.83 KiB）
+静态位图档检查：src/ bench/ 与根目录均无 png/jpg/webp 等图片资产 ✓
+
+[PASS] 最初程序 26801 ≤ 131072 字节
+TAP version 13
+# Subtest: 验收情景全部检查通过（修订换版/滞后/版权/副本/台账）
+ok 1 - 验收情景全部检查通过（修订换版/滞后/版权/副本/台账）
+  ---
+  duration_ms: 3.084415
+  ...
+# Subtest: 版权许可失效：拒单且不消耗副本额
+ok 2 - 版权许可失效：拒单且不消耗副本额
+  ---
+  duration_ms: 0.140388
+  ...
+# Subtest: 许可有效且副本够用的声部在同一批请求中照旧出单（失败隔离）
+ok 3 - 许可有效且副本够用的声部在同一批请求中照旧出单（失败隔离）
+  ---
+  duration_ms: 0.173122
+  ...
+# Subtest: 副本额耗尽即拒
+ok 4 - 副本额耗尽即拒
+  ---
+  duration_ms: 0.17333
+  ...
+# Subtest: 同一声部修订换版：新单绑新版快照，旧单定格不变
+ok 5 - 同一声部修订换版：新单绑新版快照，旧单定格不变
+  ---
+  duration_ms: 0.286273
+  ...
+# Subtest: 旧消费滞后：旧 revisionId 拒绝；旧配额视图拒绝；幂等重放不重复占额
+ok 6 - 旧消费滞后：旧 revisionId 拒绝；旧配额视图拒绝；幂等重放不重复占额
+  ---
+  duration_ms: 0.298309
+  ...
+# Subtest: 许可撤销/未生效/缺失均拒绝
+ok 7 - 许可撤销/未生效/缺失均拒绝
+  ---
+  duration_ms: 0.09133
+  ...
+# Subtest: 台账哈希链可检测篡改
+ok 8 - 台账哈希链可检测篡改
+  ---
+  duration_ms: 0.207521
+  ...
+# Subtest: canonicalJSON 键序稳定
+ok 9 - canonicalJSON 键序稳定
+  ---
+  duration_ms: 0.124896
+  ...
+# Subtest: PageCache 跟随翻页窗口保持 4 页并 close 远页位图
+ok 10 - PageCache 跟随翻页窗口保持 4 页并 close 远页位图
+  ---
+  duration_ms: 1.374729
+  ...
+# Subtest: PageCache 无窗口保护时硬容量 LRU 也不会无限增长
+ok 11 - PageCache 无窗口保护时硬容量 LRU 也不会无限增长
+  ---
+  duration_ms: 0.132558
+  ...
+# Subtest: windowFor 覆盖 当前-1/当前/当前+1/当前+2 并夹取边界
+ok 12 - windowFor 覆盖 当前-1/当前/当前+1/当前+2 并夹取边界
+  ---
+  duration_ms: 0.065093
+  ...
+# Subtest: BeatClock 用注入假帧按 BPM 产出稳定拍序列与脉冲
+ok 13 - BeatClock 用注入假帧按 BPM 产出稳定拍序列与脉冲
+  ---
+  duration_ms: 0.147426
+  ...
+# Subtest: 生成器确定性：同 seed 同谱，不同 seed 不同；每小节时值合计等于拍号
+ok 14 - 生成器确定性：同 seed 同谱，不同 seed 不同；每小节时值合计等于拍号
+  ---
+  duration_ms: 15.555885
+  ...
+# Subtest: mulberry32 周期内稳定且返回 [0,1)
+ok 15 - mulberry32 周期内稳定且返回 [0,1)
+  ---
+  duration_ms: 0.150549
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 47.09998
+════════════════════════════════════════════════════════
+  排练谱务签领台 · 四项验收情景
+  固定验收时钟：2026-12-10T11:30:00.000Z
+════════════════════════════════════════════════════════
+✅ v1 修订下第二小提琴首张领谱单出单
+✅ 首单定格在修订 v1（第8小节连弓 from=1,to=6；锚点 B@12）
+✅ 修订 v2 摄入并成为第二小提琴当前版
+✅ 同一声部随修订签出新版（ORD-0002 绑定 v2 快照）
+✅ 既往领谱单 ORD-0001 定格不变且深度冻结（篡改抛错）
+✅ 滞后客户端持旧修订签出被拒 REVISION_STALE 并告知当前 v2
+✅ 旧配额视图（认为剩 4）与台账实际（剩 3）冲突 → STALE_CONSUMPTION
+✅ 同一幂等键的滞后重试返回原单 ORD-0002，不重复占额
+✅ 刷新后的客户端按真实剩余 3 顺利出单 ORD-0003
+✅ 第一小提琴许可 2026-09-01 失效 → LICENSE_EXPIRED 拒单
+✅ 许可拒绝不消耗副本额（一提已签 0 / 配额 3）
+✅ 同一批中许可有效、副本够用的长笛照旧出单 ORD-0004
+✅ 大提琴配额 1：首张 ORD-0005 正常出单（copyNo=1）
+✅ 大提琴副本额耗尽 → QUOTA_EXHAUSTED 拒单（剩余 0）
+✅ 大提琴用尽后，长笛（许可有效/余量充足）再出 ORD-0006
+✅ 全部历史领谱单哈希链与快照指纹校验通过（6 张单）
+✅ 经历换版/滞后/拒单/用尽后，ORD-0001 内容仍为 v1 原始定格
+
+— 出单台账（定格）—
+  ORD-0001  第二小提琴  v1  林知夏（二提首席）        副本单 1  8a92048a
+  ORD-0002  第二小提琴  v2  陈墨（二提演奏员）        副本单 2  d8227506
+  ORD-0003  第二小提琴  v2  林知夏（刷新后补领）       副本单 3  39e5562b
+  ORD-0004  长笛     v1  赵青（长笛）           副本单 1  73c418b4
+  ORD-0005  大提琴    v1  孙柏（大提琴）          副本单 1  55f6e381
+  ORD-0006  长笛     v1  赵青（加领一份）         副本单 2  c049ed1b
+
+— 被拒请求 —
+  ⛔ [REVISION_STALE] stale-revision: 该声部已发布新版修订 v2（REV-DAWN-VLN2-R2），旧版 REV-DAWN-VLN2-R1 不再签出，请刷新分谱包
+  ⛔ [STALE_CONSUMPTION] stale-quota: 客户端配额视图滞后：认为剩余 4 份，台账实际剩余 3 份
+  ⛔ [LICENSE_EXPIRED] license-expired-vln1: 许可 LIC-DAWN-VLN1 已于 2026-09-01T00:00:00+08:00 失效
+  ⛔ [QUOTA_EXHAUSTED] quota-cello-exhausted: 声部副本额耗尽：配额 1，已签 1，剩余 0，申请 1
+
+检查 17/17 通过 · 出单 6 · 拒单 4 · 哈希链 完整
+
+[PASS] 谱务台：修订换版 / 旧消费滞后 / 版权失效 / 副本用尽 全部符合预期，历史领谱单不动且可溯
+静态服务：http://127.0.0.1:35541
+
+━━━ 实测模式：worker（12 连翻）━━━
+  窗口 607ms · 帧 n=43  P50=16.7 P95=16.7 P99=16.8 max=16.8ms（>24ms 0 帧, >50ms 0 帧）
+  长任务 0 个，最大 0ms
+  翻页：全命中预载=true · swap P95=0.1ms · 呈现 P95=23.5ms
+  缓存终态 keys=[10,11,12,13] size=4/4 逐出=10 close字节=0
+  JS 堆：8196879 → 8232787 usedJSHeapSize，增量 0.034 MiB
+  Worker 渲染总耗时（后台，不阻塞主线程）：115.0ms
+
+━━━ 实测模式：sync（12 连翻）━━━
+  CPU 降速 ×8（CDP 模拟平板算力）
+  窗口 4500.3ms · 帧 n=26  P50=16.8 P95=383.3 P99=450 max=450ms（>24ms 13 帧, >50ms 10 帧）
+  长任务 13 个，最大 534ms[534ms@4500.2ms] [438ms@1296.8ms] [384ms@895.8ms]
+  翻页：全命中预载=false · swap P95=190.9ms · 呈现 P95=437.2ms
+  缓存终态 keys=[] size=0/0 逐出=0 close字节=0
+  JS 堆：8411399 → 8430943 usedJSHeapSize，增量 0.019 MiB
+  同步硬画每页耗时：168.4, 185.1, 159.2, 175.1, 161.8, 190.9, 173.9, 176.2, 153.3, 151.5, 162.2, 160.5, 162.9 ms
+✅ 改进版十二连翻零长任务（≥50ms） —— longtasks=0
+✅ 帧间隔 P95 ≤ 24ms —— P95=16.7ms
+✅ 十二翻全部命中提前两页预载 —— hits=12/12
+✅ 翻页 swap P95 ≤ 16ms（翻页立就） —— swapP95=0.1ms max=0.1ms
+✅ 十二翻结束堆涨 ≤ 14 MiB —— delta=0.034MiB
+✅ 留存页数受限（缓存 ≤ 4） —— size=4 keys=[10,11,12,13]
+✅ Worker/Offscreen 路径生效且未降级切片 —— fallback=0
+✅ 浏览器/Worker 无页面错误 —— 0 errors
+✅ 对照：老版同步硬画确实产生长任务（≥1，最大≥80ms） —— longtasks=13 max=534ms 同步绘制中位=162.9ms
+✅ 对照：同步硬画造成明显帧间隔掉帧（max gap ≥ 100ms） —— frame.max=450ms P95=383.3ms
+
+报告已写入 reports/bench-report.json，截图 reports/bench-<mode>.png
+验收门：10/10 通过
+
+[BENCH PASS] 十二连翻性能验收全部通过

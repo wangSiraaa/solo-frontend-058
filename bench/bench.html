@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>十二连翻性能实测 · 交响电子分谱</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e8b64c'/%3E%3Cpath d='M13 22V9l11-2v13' stroke='%23241a05' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='10.5' cy='22' r='3.2' fill='%23241a05'/%3E%3Ccircle cx='21.5' cy='20' r='3.2' fill='%23241a05'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script>
+    // 性能探针：长任务（≥50ms）与逐帧 rAF 时间戳，必须先于业务模块安装。
+    window.__perf = { longtasks: [], frames: [] };
+    try {
+      const po = new PerformanceObserver((list) => {
+        for (const e of list.getEntries()) {
+          window.__perf.longtasks.push({ start: e.startTime, duration: e.duration, name: e.name || 'longtask' });
+        }
+      });
+      po.observe({ entryTypes: ['longtask'] });
+    } catch (err) { window.__perf.observerError = String(err); }
+    (function frameLoop(t) {
+      window.__perf.frames.push(t);
+      requestAnimationFrame(frameLoop);
+    })(performance.now());
+    window.__setBenchStatus = function (msg, kind) {
+      const el = document.getElementById('bench-status');
+      if (el) { el.textContent = msg; el.className = 'bench-status ' + (kind || 'running'); }
+    };
+  </script>
+</head>
+<body class="bench-body">
+  <header class="topbar">
+    <a class="brand" href="../index.html#/">
+      <span class="brand-mark">♪</span>
+      <span>十二连翻实测台<small>BENCH · 12 TURNS</small></span>
+    </a>
+    <span id="bench-status" class="bench-status running">初始化探针…</span>
+    <a href="../index.html#/" style="margin-left:auto;color:var(--text-dim);font-size:13px;font-weight:600">返回应用 →</a>
+  </header>
+
+  <div class="bench-toolbar">
+    <strong id="bench-mode" style="color:var(--accent)">mode=?</strong>
+    <span id="bench-meta" class="muted" style="font-size:12.5px"></span>
+    <span style="margin-left:auto" class="muted" style="font-size:12px">节拍灯全程运行 · 探针记录长任务与帧间隔</span>
+  </div>
+
+  <section class="beat-bar-panel" style="position:static;margin:14px 16px 0">
+    <div id="beat-slot"></div>
+  </section>
+
+  <div id="bench-stage">
+    <canvas id="bench-canvas" class="score-canvas" width="1400" height="1980"></canvas>
+  </div>
+
+  <pre id="bench-report">benchmark running…</pre>
+
+  <script type="module" src="../src/bench/bench-runner.js"></script>
+</body>
+</html>
